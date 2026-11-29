@@ -33,6 +33,7 @@
   /Depressed
   /Anxiety
   /Overthinking
+  /Despair
 
 > cat /sys/class/role
   - Larper
