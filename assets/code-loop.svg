@@ -19,6 +19,11 @@
       font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 13px;
     }
+    .ln {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      fill: #475569;
+    }
     .title {
       font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 11px;
@@ -36,8 +41,8 @@
     }
     @keyframes scan {
       0% { transform: translateY(34px); opacity: 0; }
-      10% { opacity: 0.12; }
-      90% { opacity: 0.12; }
+      10% { opacity: 0.14; }
+      90% { opacity: 0.14; }
       100% { transform: translateY(210px); opacity: 0; }
     }
   </style>
@@ -56,31 +61,26 @@
   <text x="230" y="22" text-anchor="middle" class="title">avrlln@arch: ~/life/main.c</text>
 
   <!-- Subtle animated scanline -->
-  <rect class="scanline" x="4" y="0" width="452" height="2" fill="#00F7FF" />
+  <rect class="scanline" x="4" y="34" width="452" height="2" fill="#00F7FF" opacity="0" />
 
-  <!-- Code Lines -->
-  <text x="24" y="62" class="code">
-    <tspan fill="#64748B">1  </tspan><tspan fill="#C084FC">int</tspan> <tspan fill="#00F7FF">main</tspan><tspan fill="#E2E8F0">() {</tspan>
-  </text>
-  <text x="24" y="84" class="code">
-    <tspan fill="#64748B">2  </tspan><tspan fill="#C084FC">    while</tspan><tspan fill="#E2E8F0"> (</tspan><tspan fill="#38BDF8">alive</tspan><tspan fill="#E2E8F0">()) {</tspan>
-  </text>
-  <text x="24" y="106" class="code">
-    <tspan fill="#64748B">3  </tspan><tspan fill="#00F7FF">        eat</tspan><tspan fill="#E2E8F0">();</tspan>
-  </text>
-  <text x="24" y="128" class="code">
-    <tspan fill="#64748B">4  </tspan><tspan fill="#00F7FF">        sleep</tspan><tspan fill="#E2E8F0">();</tspan>
-  </text>
-  <text x="24" y="150" class="code">
-    <tspan fill="#64748B">5  </tspan><tspan fill="#00F7FF">        code</tspan><tspan fill="#E2E8F0">();</tspan>
-  </text>
-  <text x="24" y="172" class="code">
-    <tspan fill="#64748B">6  </tspan><tspan fill="#00F7FF">        repeat</tspan><tspan fill="#E2E8F0">();</tspan>
-  </text>
-  <text x="24" y="194" class="code">
-    <tspan fill="#64748B">7  </tspan><tspan fill="#E2E8F0">    }</tspan> <tspan fill="#C084FC">return</tspan> <tspan fill="#F472B6">0</tspan><tspan fill="#E2E8F0">; }</tspan>
-  </text>
+  <!-- Line Numbers -->
+  <text x="24" y="62" class="ln">1</text>
+  <text x="24" y="84" class="ln">2</text>
+  <text x="24" y="106" class="ln">3</text>
+  <text x="24" y="128" class="ln">4</text>
+  <text x="24" y="150" class="ln">5</text>
+  <text x="24" y="172" class="ln">6</text>
+  <text x="24" y="194" class="ln">7</text>
 
-  <!-- Blinking Cursor -->
-  <rect class="cursor" x="232" y="182" width="8" height="15" rx="1" fill="#00F7FF" filter="url(#cursor-glow)" />
+  <!-- Properly Indented Code Lines -->
+  <text x="48" y="62" class="code"><tspan fill="#C084FC">int</tspan><tspan fill="#E2E8F0">&#160;</tspan><tspan fill="#00F7FF">main</tspan><tspan fill="#E2E8F0">() {</tspan></text>
+  <text x="74" y="84" class="code"><tspan fill="#C084FC">while</tspan><tspan fill="#E2E8F0">&#160;(</tspan><tspan fill="#38BDF8">alive</tspan><tspan fill="#E2E8F0">()) {</tspan></text>
+  <text x="100" y="106" class="code"><tspan fill="#00F7FF">eat</tspan><tspan fill="#E2E8F0">();</tspan></text>
+  <text x="100" y="128" class="code"><tspan fill="#00F7FF">sleep</tspan><tspan fill="#E2E8F0">();</tspan></text>
+  <text x="100" y="150" class="code"><tspan fill="#00F7FF">code</tspan><tspan fill="#E2E8F0">();</tspan></text>
+  <text x="100" y="172" class="code"><tspan fill="#00F7FF">repeat</tspan><tspan fill="#E2E8F0">();</tspan></text>
+  <text x="74" y="194" class="code"><tspan fill="#E2E8F0">}&#160;</tspan><tspan fill="#C084FC">return</tspan><tspan fill="#E2E8F0">&#160;</tspan><tspan fill="#F472B6">0</tspan><tspan fill="#E2E8F0">; }</tspan></text>
+
+  <!-- Blinking Cursor right after line 7 -->
+  <rect class="cursor" x="178" y="182" width="8" height="15" rx="1" fill="#00F7FF" filter="url(#cursor-glow)" />
 </svg>

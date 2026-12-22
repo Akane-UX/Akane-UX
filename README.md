@@ -1,11 +1,10 @@
-<!-- Animated Header Banner (Capsule Render) -->
+<!-- Animated Hero Header (ilyamiro-inspired Material Expressive Card) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:006680,100:00F7FF&height=180&section=header&text=AVRIL&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Designer%20%7C%20Lazy%20Programmer&descSize=15&descAlignY=62&descColor=E2E8F0" width="100%" alt="Header Wave" />
-</div>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <img src="assets/hero-light.svg" width="100%" alt="AVRIL — Designer | Lazy Programmer" />
+  </picture>
 
-<!-- Hero Banner, Typing Animation & Quick Badges -->
-<div align="center">
-  <img src="Manhattan Cafe(2).jpg" width="46%" alt="Banner" />
   <br><br>
 
   <a href="https://git.io/typing-svg">
