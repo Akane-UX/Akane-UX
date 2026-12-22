@@ -40,7 +40,7 @@
 
 <br>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="26" height="26" /> Identity_Matrix
+## Identity_Matrix
 
 <img align="right" width="275" src="https://i.pinimg.com/originals/8d/4b/77/8d4b77c44b7a68c0fd609411e2c0ec3c.gif" alt="aesthetic gif" />
 
@@ -96,24 +96,54 @@
 
 <br>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" alt="High Voltage" width="26" height="26" /> Arsenal
+## Arsenal
 
 <div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,cpp,dart,python,golang,git,github,vscode,linux,photoshop,bash&theme=dark&perline=11" alt="Tech Stack" />
-  </a>
 
-  <br><br>
+#### Languages
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=rust,cpp,go,py,dart,js,kotlin,postgres,bash&theme=dark&perline=9" alt="Programming Languages" />
+</a>
 
-  <!-- Styled Tech & Environment Badges -->
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Arch Linux" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Rust" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="C++" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Go" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Python" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Dart" />
-  <img src="https://img.shields.io/badge/Qt_/_QML-41CD52?style=flat-square&logo=qt&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="QML" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Bash" />
+#### Frameworks & UI
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,fastapi,qt&theme=dark&perline=8" alt="Frameworks and UI" />
+</a>
+<br>
+<img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="GSAP" />
+<img src="https://img.shields.io/badge/QML_/_Quickshell-41CD52?style=flat-square&logo=qt&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="QML / Quickshell" />
+<img src="https://img.shields.io/badge/Slint-2379F4?style=flat-square&logo=rust&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Slint" />
+<img src="https://img.shields.io/badge/Tokio-000000?style=flat-square&logo=rust&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Tokio" />
+
+#### System, OS & Dev Tools
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=arch,linux,git,github,vscode&theme=dark&perline=8" alt="OS and Dev Tools" />
+</a>
+<br>
+<img src="https://img.shields.io/badge/Hyprland-00F7FF?style=flat-square&logo=hyprland&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Hyprland" />
+<img src="https://img.shields.io/badge/Wayland-FFBC00?style=flat-square&logo=wayland&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Wayland" />
+<img src="https://img.shields.io/badge/Fish_Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Fish Shell" />
+<img src="https://img.shields.io/badge/Systemd-000000?style=flat-square&logo=linux&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Systemd" />
+
+#### Creative, Design & Video Software
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai,pr,ae&theme=dark&perline=8" alt="Creative Software" />
+</a>
+<br>
+<img src="https://img.shields.io/badge/Lightroom-31A8FF?style=flat-square&logo=adobelightroom&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Adobe Lightroom" />
+<img src="https://img.shields.io/badge/Affinity_Designer-1B72BE?style=flat-square&logo=affinitydesigner&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Affinity Designer" />
+<img src="https://img.shields.io/badge/CorelDRAW-00923F?style=flat-square&logo=vectorlogozone&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="CorelDRAW" />
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Canva" />
+<img src="https://img.shields.io/badge/CapCut-000000?style=flat-square&logo=youtubestudio&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="CapCut" />
+
+#### Security & Network Tools
+<img src="https://img.shields.io/badge/Nmap-0D1117?style=flat-square&logo=gnubash&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Nmap" />
+<img src="https://img.shields.io/badge/Nuclei-0D1117?style=flat-square&logo=securityscorecard&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Nuclei" />
+<img src="https://img.shields.io/badge/Gobuster-0D1117?style=flat-square&logo=go&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Gobuster" />
+<img src="https://img.shields.io/badge/Metasploit-0D1117?style=flat-square&logo=metasploit&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Metasploit" />
+<img src="https://img.shields.io/badge/Wireshark-0D1117?style=flat-square&logo=wireshark&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Wireshark" />
+<img src="https://img.shields.io/badge/Radare2-0D1117?style=flat-square&logo=linux&logoColor=00F7FF&labelColor=0D1117&color=161B22" alt="Radare2" />
+
 </div>
 
 <br>
@@ -124,7 +154,7 @@
 
 <br>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Telemetry" width="26" height="26" /> Telemetry
+## Telemetry
 
 <div align="center">
   <!-- GitHub Stats & Top Languages Side-by-Side -->
@@ -165,7 +195,7 @@
 
 <br>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Video%20Game.png" alt="Activity Log" width="26" height="26" /> Activity Log
+## Activity Log
 
 <div align="center">
   <picture>
@@ -183,10 +213,10 @@
 
 <br>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" alt="Team" width="26" height="26" /> Team
+## Team
 
 <div align="center">
-  <img src="classlogo.png" width="300" alt="Team Logo" />
+  <img src="assets/team-logo.png" width="320" alt="Team Logo" />
 </div>
 
 <br>
@@ -197,14 +227,19 @@
 
 <br>
 
+<!-- Standalone Animated Code Preview -->
 <div align="center">
-  <!-- Animated Terminal Loop SVG -->
   <img src="assets/code-loop.svg" width="460" alt="while (alive()) loop" />
+</div>
 
-  <br><br>
+<br>
 
-  <!-- Animated Footer Wave (Capsule Render) -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:006680,100:0D1117&height=110&section=footer&animation=twinkling" width="100%" alt="Footer Wave" />
-
-  <sub>crafted with caffeine &amp; curiosity &nbsp;&middot;&nbsp; <a href="https://github.com/Akane-UX">@Akane-UX</a></sub>
+<!-- Animated Expressive Footer Card (matching Hero Header) -->
+<div align="center">
+  <a href="https://github.com/Akane-UX">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+      <img src="assets/footer-light.svg" width="100%" alt="crafted with caffeine and curiosity — @Akane-UX" />
+    </picture>
+  </a>
 </div>
