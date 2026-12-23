@@ -19,12 +19,6 @@
   <a href="https://github.com/Akane-UX">
     <img src="https://komarev.com/ghpvc/?username=Akane-UX&label=Profile+Views&color=00F7FF&style=for-the-badge" alt="Profile Views" />
   </a>
-  <a href="https://github.com/Akane-UX?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Akane-UX?label=Stars&style=for-the-badge&logo=github&logoColor=00F7FF&color=00F7FF&labelColor=0D1117" alt="Stars" />
-  </a>
-  <a href="https://github.com/Akane-UX?tab=followers">
-    <img src="https://img.shields.io/github/followers/Akane-UX?label=Followers&style=for-the-badge&logo=github&logoColor=00F7FF&color=00F7FF&labelColor=0D1117" alt="Followers" />
-  </a>
 
   <br><br>
 
@@ -177,13 +171,6 @@
   <!-- Contribution Activity Graph -->
   <a href="https://github.com/Akane-UX">
     <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Akane-UX&bg_color=0D1117&color=00F7FF&line=00F7FF&point=FFFFFF&area=true&area_color=00F7FF&hide_border=true&custom_title=Akane-UX%27s%20Contribution%20Graph" width="100%" alt="Activity Graph" />
-  </a>
-
-  <br><br>
-
-  <!-- GitHub Profile Trophies -->
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Akane-UX&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
   </a>
 </div>
 
